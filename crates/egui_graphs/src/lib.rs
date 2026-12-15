@@ -37,6 +37,7 @@ pub use layouts::hierarchical::{
     Hierarchical as LayoutHierarchical, Orientation as LayoutHierarchicalOrientation,
     State as LayoutStateHierarchical,
 };
+pub use layouts::layered::{Layered as LayoutLayered, State as LayoutStateLayered};
 pub use layouts::random::{Random as LayoutRandom, State as LayoutStateRandom};
 pub use layouts::{AnimatedState, Layout, LayoutState};
 pub use metadata::{reset_metadata, MetadataFrame};
