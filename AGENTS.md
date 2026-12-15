@@ -1,8 +1,9 @@
 # egui_graphs: working on it for tf
 
 Rules for an agent that changes this repository. The branch `v1` is the default branch for the work
-that comes from [tf](https://github.com/blitzarx1/tf): cut a feature branch from `v1`, merge it
-into `v1`, never into `main`, and never push to `v1` directly. `v1` leads to the first stable tag
+that comes from [tf](https://github.com/blitzarx1/tf): cut a feature branch from `v1` and merge it
+into `v1`, never into `main`; the merge into `v1` happens when the owner chooses it. `main` is not
+touched. `v1` leads to the first stable tag
 of `egui_graphs`, which is posted together with the first stable version of tf.
 
 ## the contract
